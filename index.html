@@ -1,0 +1,996 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VoltCore ECU Lab Maldives — Precision ECU Repair, Programming &amp; Diagnostics</title>
+  <meta
+    name="description"
+    content="VoltCore ECU Lab Maldives: Specialist automotive ECU repair, ECU programming &amp; re-flashing, TCU repair, cloning, and immobilizer coding. Contact Dinesh Madushanka (+960 751 2539 / mthdinesh@gmail.com)."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Noto+Sans+Sinhala:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Background ambient circuit grid -->
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-1" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-2" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="VoltCore ECU Lab Maldives Home">
+        <span class="brand-icon" aria-hidden="true">
+          <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="8" y="8" width="20" height="20" rx="4" stroke="currentColor" stroke-width="2" />
+            <rect x="13" y="13" width="10" height="10" rx="1.5" fill="var(--accent)" />
+            <path d="M13 3V8M18 3V8M23 3V8M13 28V33M18 28V33M23 28V33M3 13H8M3 18H8M3 23H8M28 13H33M28 18H33M28 23H33" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>VOLT<span class="accent-text">CORE</span> ECU</strong>
+          <small>MALDIVES • REPAIR &amp; PROGRAMMING</small>
+        </span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary Navigation">
+        <a href="#services" data-i18n="nav_services">Services</a>
+        <a href="#machinery" data-i18n="nav_machinery">Machinery</a>
+        <a href="#diagnostics" data-i18n="nav_diagnostics">Fault Checker</a>
+        <a href="#youtube" data-i18n="nav_youtube">YouTube</a>
+        <a href="#pricing" data-i18n="nav_pricing">Pricing</a>
+      </nav>
+
+      <div class="nav-actions">
+        <div class="lang-switch" role="group" aria-label="Language Switcher">
+          <button type="button" class="lang-btn active" data-lang="en">EN</button>
+          <button type="button" class="lang-btn" data-lang="si">සිංහල</button>
+        </div>
+        <a href="#contact" class="btn btn-primary btn-sm" data-i18n="nav_cta">Book Bench Test</a>
+        <button
+          type="button"
+          class="mobile-toggle"
+          id="mobileToggle"
+          aria-label="Toggle Menu"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="status-pill">
+            <span class="pulse-dot"></span>
+            <span data-i18n="hero_badge">MALDIVES ECU LAB • REPAIR &amp; PROGRAMMING • 12-MO WARRANTY</span>
+          </div>
+
+          <h1 class="hero-title" data-i18n="hero_title">
+            Precision ECU Repair, Programming &amp; Chip-Level Diagnostics
+          </h1>
+
+          <p class="hero-subtitle" data-i18n="hero_subtitle">
+            Save up to 70% compared to dealership unit replacements. We restore water-damaged or dead ECUs, perform full ECU programming &amp; re-flashing, TCU repairs, and immobilizer coding across the Maldives.
+          </p>
+
+          <div class="hero-cta-group">
+            <a href="#diagnostics" class="btn btn-primary btn-lg">
+              <span data-i18n="hero_cta_primary">Check Your ECU Fault</span>
+              <svg viewBox="0 0 20 20" fill="none" class="btn-icon" aria-hidden="true">
+                <path d="M4 10H16M16 10L11 5M16 10L11 15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-outline btn-lg" data-i18n="hero_cta_secondary">
+              Send ECU by Courier / Book Bay
+            </a>
+          </div>
+
+          <div class="hero-stats">
+            <div class="stat-item">
+              <span class="stat-value">4,800+</span>
+              <span class="stat-label" data-i18n="stat_1">ECUs Restored</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <span class="stat-value">24–48h</span>
+              <span class="stat-label" data-i18n="stat_2">Avg Turnaround</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <span class="stat-value">12 Mo</span>
+              <span class="stat-label" data-i18n="stat_3">Lab Warranty</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-image-frame">
+            <img
+              src="assets/hero-ecu-bench.jpg"
+              alt="Automotive ECU repair workbench with open PCB and oscilloscope probes"
+              class="hero-img"
+            />
+            <div class="image-overlay-gradient"></div>
+
+            <!-- Live Bench Telemetry Card -->
+            <div class="telemetry-card" aria-label="Simulated ECU Bench Test Telemetry">
+              <div class="telemetry-header">
+                <span class="mono-label">BENCH_RIG // CAN-BUS ACTIVE</span>
+                <span class="badge-ok" id="telemetryStatus">PASS • 500kbps</span>
+              </div>
+              <div class="waveform-box">
+                <svg viewBox="0 0 260 44" class="waveform-svg" preserveAspectRatio="none" aria-hidden="true">
+                  <path
+                    class="wave-line wave-cyan"
+                    d="M0,22 L18,22 L22,8 L28,36 L34,22 L56,22 L60,10 L66,34 L72,22 L98,22 L102,6 L108,38 L114,22 L142,22 L146,10 L152,34 L158,22 L185,22 L189,8 L195,36 L201,22 L230,22 L234,12 L240,32 L246,22 L260,22"
+                    fill="none"
+                  />
+                </svg>
+              </div>
+              <div class="telemetry-metrics">
+                <div>
+                  <small>SUPPLY</small>
+                  <strong class="mono-val" id="simVoltage">13.8 V</strong>
+                </div>
+                <div>
+                  <small>5V REF</small>
+                  <strong class="mono-val cyan-text">5.00 V</strong>
+                </div>
+                <div>
+                  <small>INJ DRIVER</small>
+                  <strong class="mono-val green-text">LOCKED OK</strong>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Supported ECU Systems & Vehicle Brands -->
+    <section class="brands-strip">
+      <div class="container">
+        <p class="strip-label" data-i18n="brands_label">SUPPORTED ECU ARCHITECTURES &amp; VEHICLE MANUFACTURERS</p>
+        <div class="brand-pills">
+          <span class="brand-pill">BOSCH MED17 / EDC17</span>
+          <span class="brand-pill">DENSO 1GD / HYBRID</span>
+          <span class="brand-pill">CONTINENTAL / SIEMENS</span>
+          <span class="brand-pill">DELPHI / HITACHI</span>
+          <span class="brand-pill">TOYOTA • LEXUS</span>
+          <span class="brand-pill">HONDA • NISSAN</span>
+          <span class="brand-pill">BMW • MERCEDES-BENZ</span>
+          <span class="brand-pill">VW • AUDI DSG</span>
+          <span class="brand-pill accent-pill">KOMATSU • HITACHI</span>
+          <span class="brand-pill accent-pill">CATERPILLAR • KOBELCO</span>
+          <span class="brand-pill accent-pill">HINO • VOLVO</span>
+          <span class="brand-pill accent-pill">DEEP SEA (DSE)</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Core Services Section -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag" data-i18n="services_tag">SPECIALIST CAPABILITIES</span>
+          <h2 class="section-title" data-i18n="services_title">Complete Automotive Electronics Restoration</h2>
+          <p class="section-desc" data-i18n="services_desc">
+            Every unit is tested under real load and thermal conditions before leaving our ESD-safe workbench.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <rect x="5" y="5" width="14" height="14" rx="2" />
+                <path d="M9 1v4M15 1v4M9 19v4M15 19v4M1 9h4M1 15h4M19 9h4M19 15h4" />
+              </svg>
+            </div>
+            <h3 data-i18n="srv_1_title">Engine ECU / ECM Repair</h3>
+            <p data-i18n="srv_1_desc">
+              Fixing no-start faults, burnt injector or ignition coil drivers, 5V sensor reference drops, throttle body circuit failures, and water-damaged PCBs.
+            </p>
+            <ul class="service-tags">
+              <li>MOSFETs &amp; ICs</li>
+              <li>5V Regulator</li>
+              <li>Water Recovery</li>
+            </ul>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon cyan-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M16 18l6-6-6-6M8 6l-6 6 6 6" />
+              </svg>
+            </div>
+            <h3 data-i18n="srv_prog_title">ECU Programming &amp; Re-Flashing</h3>
+            <p data-i18n="srv_prog_desc">
+              OEM software updates, OBD &amp; Bench/Boot flashing, injector &amp; VIN coding, checksum correction, Stage 1 calibration, and DPF/EGR/AdBlue programming solutions.
+            </p>
+            <ul class="service-tags">
+              <li>Bench / OBD Flash</li>
+              <li>OEM Coding</li>
+              <li>Calibration</li>
+            </ul>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M8 7h8M8 12h8M8 17h5" />
+                <rect x="4" y="3" width="16" height="18" rx="2" />
+              </svg>
+            </div>
+            <h3 data-i18n="srv_2_title">ECU Cloning &amp; Virginizing</h3>
+            <p data-i18n="srv_2_desc">
+              Full EEPROM, D-Flash, and P-Flash data transfer to a replacement donor ECU—plug-and-play without losing original VIN or immobilizer pairing.
+            </p>
+            <ul class="service-tags">
+              <li>1:1 Data Clone</li>
+              <li>Plug &amp; Play</li>
+              <li>Checksum Fix</li>
+            </ul>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon cyan-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <circle cx="7.5" cy="15.5" r="4.5" />
+                <path d="M21 2l-9.6 9.6M15.5 7.5l3 3L22 7l-3-3" />
+              </svg>
+            </div>
+            <h3 data-i18n="srv_3_title">Immobilizer &amp; Smart Key Programming</h3>
+            <p data-i18n="srv_3_desc">
+              Resolving flashing security lights, lost sync after battery drain, BMW CAS/FEM/BDC, Mercedes EIS/ESL, and smart key ECU programming.
+            </p>
+            <ul class="service-tags">
+              <li>IMMO Sync</li>
+              <li>Smart Key Coding</li>
+              <li>EEPROM Recovery</li>
+            </ul>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <circle cx="12" cy="12" r="3" />
+                <path d="M19.4 15a1.65 1.65 0 00.33 1.82l.06.06a2 2 0 01-2.83 2.83l-.06-.06a1.65 1.65 0 00-1.82-.33 1.65 1.65 0 00-1 1.51V21a2 2 0 01-4 0v-.09A1.65 1.65 0 009 19.4a1.65 1.65 0 00-1.82.33l-.06.06a2 2 0 01-2.83-2.83l.06-.06a1.65 1.65 0 00.33-1.82 1.65 1.65 0 00-1.51-1H3a2 2 0 010-4h.09A1.65 1.65 0 004.6 9a1.65 1.65 0 00-.33-1.82l-.06-.06a2 2 0 012.83-2.83l.06.06a1.65 1.65 0 001.82.33H9a1.65 1.65 0 001-1.51V3a2 2 0 014 0v.09a1.65 1.65 0 001 1.51 1.65 1.65 0 001.82-.33l.06-.06a2 2 0 012.83 2.83l-.06.06a1.65 1.65 0 00-.33 1.82V9c.26.6.77 1 1.51 1H21a2 2 0 010 4h-.09a1.65 1.65 0 00-1.51 1z" />
+              </svg>
+            </div>
+            <h3 data-i18n="srv_4_title">TCU / Gearbox Repair &amp; Programming</h3>
+            <p data-i18n="srv_4_desc">
+              DSG DQ200/DQ250 mechatronic repairs &amp; flashing, CVT pressure sensor faults, Mercedes 7G-Tronic conductor plates, and limp-mode solenoid drivers.
+            </p>
+            <ul class="service-tags">
+              <li>DSG Mechatronic</li>
+              <li>TCU Flashing</li>
+              <li>CVT / 7G-Tronic</li>
+            </ul>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon cyan-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" />
+              </svg>
+            </div>
+            <h3 data-i18n="srv_5_title">Hybrid, EV, ABS &amp; SRS Modules</h3>
+            <p data-i18n="srv_5_desc">
+              Toyota/Honda hybrid inverter PCBs &amp; BMS battery ECUs, ABS pump driver repairs, Body Control Modules (BCM), and clean Airbag SRS crash data resets.
+            </p>
+            <ul class="service-tags">
+              <li>Hybrid BMS</li>
+              <li>ABS / BCM</li>
+              <li>SRS Crash Reset</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Heavy Machinery, Commercial Trucks & Deep Sea Scanning -->
+    <section class="section section-alt" id="machinery">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag" data-i18n="mach_tag">HEAVY EQUIPMENT &amp; GENSET DIAGNOSTICS</span>
+          <h2 class="section-title" data-i18n="mach_title">Heavy Machinery, Trucks &amp; Deep Sea Controller Scanning</h2>
+          <p class="section-desc" data-i18n="mach_desc">
+            On-site and bench diagnostics, ECM repair, and programming across the Maldives for construction excavators, diesel trucks, marine engines, and Deep Sea generator controllers.
+          </p>
+        </div>
+
+        <div class="machinery-showcase">
+          <article class="mach-photo-card">
+            <div class="mach-img-wrap">
+              <img
+                src="assets/heavy-machinery-scan.jpg"
+                alt="Heavy construction excavator connected to diagnostic laptop scanner"
+              />
+              <span class="mach-badge-float">J1939 • OEM EXCAVATOR SCAN</span>
+            </div>
+            <div class="mach-photo-body">
+              <h3 data-i18n="mach_card1_t">Excavators, Loaders &amp; Construction Fleet</h3>
+              <p data-i18n="mach_card1_d">
+                Live hydraulic pump &amp; engine ECM fault scanning, common-rail injector coding, throttle/governor actuator diagnostics, and controller repair for Komatsu, Hitachi, Caterpillar, Kobelco, and Volvo machines.
+              </p>
+            </div>
+          </article>
+
+          <article class="mach-photo-card">
+            <div class="mach-img-wrap">
+              <img
+                src="assets/deepsea-truck-diag.jpg"
+                alt="Deep Sea generator controller and diesel truck ECM connected to diagnostic interface"
+              />
+              <span class="mach-badge-float cyan-float">DSE GENSET • HINO / VOLVO ECM</span>
+            </div>
+            <div class="mach-photo-body">
+              <h3 data-i18n="mach_card2_t">Deep Sea (DSE) Generators &amp; Heavy Trucks</h3>
+              <p data-i18n="mach_card2_d">
+                Deep Sea Electronics (DSE) module diagnostics, firmware &amp; ATS configuration, plus Hino &amp; Volvo commercial truck ECM repair, DPR/DPF resets, and CAN-Bus troubleshooting.
+              </p>
+            </div>
+          </article>
+        </div>
+
+        <div class="machinery-brands-grid" aria-label="Supported Heavy Machinery and Generator Brands">
+          <button type="button" class="mach-brand-card" data-machine="Komatsu">
+            <strong>KOMATSU</strong>
+            <span data-i18n="mb_komatsu">Excavators &amp; Loaders Scan / ECM</span>
+          </button>
+          <button type="button" class="mach-brand-card" data-machine="Hitachi">
+            <strong>HITACHI</strong>
+            <span data-i18n="mb_hitachi">ZX Series Hydraulic &amp; Engine ECU</span>
+          </button>
+          <button type="button" class="mach-brand-card" data-machine="Caterpillar (CAT)">
+            <strong>CATERPILLAR</strong>
+            <span data-i18n="mb_cat">CAT ET Diagnostics, Flash &amp; ECM</span>
+          </button>
+          <button type="button" class="mach-brand-card" data-machine="Hino">
+            <strong>HINO</strong>
+            <span data-i18n="mb_hino">Hino DX2 Scan, DPR &amp; Common-Rail</span>
+          </button>
+          <button type="button" class="mach-brand-card" data-machine="Kobelco">
+            <strong>KOBELCO</strong>
+            <span data-i18n="mb_kobelco">SK Mechatronic &amp; Engine Scan</span>
+          </button>
+          <button type="button" class="mach-brand-card" data-machine="Volvo">
+            <strong>VOLVO</strong>
+            <span data-i18n="mb_volvo">Volvo CE, Trucks &amp; Penta Marine</span>
+          </button>
+          <button type="button" class="mach-brand-card dse-card" data-machine="Deep Sea (DSE)">
+            <strong>DEEP SEA (DSE)</strong>
+            <span data-i18n="mb_dse">Generator Controller Scan &amp; Config</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive ECU Fault Checker -->
+    <section class="section section-alt" id="diagnostics">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag" data-i18n="diag_tag">INTERACTIVE PRE-CHECK</span>
+          <h2 class="section-title" data-i18n="diag_title">Instant ECU Fault &amp; Repairability Checker</h2>
+          <p class="section-desc" data-i18n="diag_desc">
+            Select a vehicle symptom or OBD-II fault code below to see the likely PCB cause, repair feasibility, and estimated turnaround.
+          </p>
+        </div>
+
+        <div class="diag-panel">
+          <div class="diag-controls">
+            <div class="diag-block">
+              <label class="diag-label" data-i18n="diag_symptom_label">1. Choose Primary Symptom</label>
+              <div class="chip-grid" id="symptomChips">
+                <button type="button" class="diag-chip active" data-fault="misfire" data-i18n="sym_misfire">
+                  No Spark / Misfire Driver
+                </button>
+                <button type="button" class="diag-chip" data-fault="no_comm" data-i18n="sym_no_comm">
+                  No OBD / Scanner Comm
+                </button>
+                <button type="button" class="diag-chip" data-fault="water" data-i18n="sym_water">
+                  Water / Flood Corrosion
+                </button>
+                <button type="button" class="diag-chip" data-fault="immo" data-i18n="sym_immo">
+                  Immobilizer / Security Lock
+                </button>
+                <button type="button" class="diag-chip" data-fault="tcu" data-i18n="sym_tcu">
+                  Gearbox Stuck in Limp Mode
+                </button>
+                <button type="button" class="diag-chip" data-fault="p0606" data-i18n="sym_p0606">
+                  Internal Checksum / P0606
+                </button>
+              </div>
+            </div>
+
+            <div class="diag-block">
+              <label class="diag-label" for="dtcInput" data-i18n="diag_dtc_label">2. Or Quick-Select / Enter OBD-II Fault Code</label>
+              <div class="dtc-input-row">
+                <input
+                  type="text"
+                  id="dtcInput"
+                  placeholder="e.g. P0606, U0100, P0201, P0351..."
+                  maxlength="12"
+                />
+                <button type="button" class="btn btn-primary" id="dtcSearchBtn" data-i18n="diag_analyze_btn">
+                  Analyze
+                </button>
+              </div>
+              <div class="quick-codes">
+                <span>Quick DTC:</span>
+                <button type="button" class="code-pill" data-code="P0606">P0606</button>
+                <button type="button" class="code-pill" data-code="U0100">U0100</button>
+                <button type="button" class="code-pill" data-code="P0201">P0201</button>
+                <button type="button" class="code-pill" data-code="P0351">P0351</button>
+                <button type="button" class="code-pill" data-code="P17BF">P17BF</button>
+                <button type="button" class="code-pill" data-code="P0685">P0685</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="diag-result" id="diagResult" aria-live="polite">
+            <div class="result-top">
+              <div>
+                <span class="result-code mono-val" id="resCode">FAULT // IGN-INJ DRIVER</span>
+                <h3 id="resTitle">Injector / Ignition Coil MOSFET Failure</h3>
+              </div>
+              <span class="repair-badge" id="resStatus">96% REPAIRABLE</span>
+            </div>
+
+            <p class="result-summary" id="resSummary">
+              A shorted coil pack or wiring harness fault commonly burns out the high-current MOSFET driver or pre-driver IC inside the ECU, leaving one or more cylinders dead even after replacing coils/plugs.
+            </p>
+
+            <div class="result-meta-grid">
+              <div class="meta-box">
+                <small data-i18n="res_lbl_pcb">LIKELY PCB COMPONENT</small>
+                <strong id="resComponent">Driver MOSFETs, Gate Resistors &amp; Flyback Diodes</strong>
+              </div>
+              <div class="meta-box">
+                <small data-i18n="res_lbl_method">LAB SOLUTION</small>
+                <strong id="resMethod">Component Replacement + Oscilloscope Load Test</strong>
+              </div>
+              <div class="meta-box">
+                <small data-i18n="res_lbl_time">EST. TURNAROUND</small>
+                <strong id="resTime">Same Day (4–8 Hours)</strong>
+              </div>
+            </div>
+
+            <div class="result-actions">
+              <button type="button" class="btn btn-primary" id="prefillQuoteBtn" data-i18n="res_cta_quote">
+                Request Quote for This Fault
+              </button>
+              <a
+                href="https://wa.me/9607512539"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-outline"
+                id="whatsappFaultBtn"
+                data-i18n="res_cta_whatsapp"
+              >
+                WhatsApp Dinesh (+960 751 2539)
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Lab Craft & Process Showcase -->
+    <section class="section" id="process">
+      <div class="container">
+        <div class="process-layout">
+          <div class="process-visuals">
+            <div class="visual-card main-visual">
+              <img
+                src="assets/ecu-micro-soldering.jpg"
+                alt="Macro view of precision micro-soldering on an automotive ECU circuit board"
+              />
+              <div class="visual-caption">
+                <span class="mono-label">01 // ESD-SAFE MICRO-SOLDERING</span>
+                <p data-i18n="vis_cap_1">OEM-grade BGA &amp; SMD rework under stereo microscope</p>
+              </div>
+            </div>
+            <div class="visual-card sub-visual">
+              <img
+                src="assets/diagnostic-car-bay.jpg"
+                alt="Modern car connected to OBD-II diagnostic laptop in high-tech bay"
+              />
+              <div class="visual-caption">
+                <span class="mono-label">02 // VEHICLE &amp; BENCH VERIFICATION</span>
+                <p data-i18n="vis_cap_2">Live waveform &amp; road-load confirmation</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="process-steps-wrap">
+            <span class="section-tag" data-i18n="proc_tag">HOW WE WORK</span>
+            <h2 class="section-title" data-i18n="proc_title">4-Stage Lab Verification Protocol</h2>
+            <p class="section-desc" data-i18n="proc_desc">
+              We never guess or blindly swap parts. Every ECU undergoes a documented engineering workflow.
+            </p>
+
+            <div class="timeline">
+              <div class="timeline-item">
+                <div class="step-num">01</div>
+                <div>
+                  <h3 data-i18n="step_1_t">Bench Pinout &amp; Full Data Backup</h3>
+                  <p data-i18n="step_1_d">
+                    Before touching the board, we connect via OEM pinout to read current draw, CAN activity, and back up your EEPROM/Flash so vehicle data is 100% safe.
+                  </p>
+                </div>
+              </div>
+
+              <div class="timeline-item">
+                <div class="step-num">02</div>
+                <div>
+                  <h3 data-i18n="step_2_t">Thermal Imaging &amp; Curve Tracing</h3>
+                  <p data-i18n="step_2_d">
+                    Using FLIR thermal cameras and multi-channel oscilloscopes, we pinpoint shorted regulators, cracked solder joints, and corroded PCB vias.
+                  </p>
+                </div>
+              </div>
+
+              <div class="timeline-item">
+                <div class="step-num">03</div>
+                <div>
+                  <h3 data-i18n="step_3_t">OEM-Spec Component Repair</h3>
+                  <p data-i18n="step_3_d">
+                    Failed automotive-temp-rated ICs are replaced with genuine OEM components, cleaned ultrasonically, and sealed with protective conformal coating.
+                  </p>
+                </div>
+              </div>
+
+              <div class="timeline-item">
+                <div class="step-num">04</div>
+                <div>
+                  <h3 data-i18n="step_4_t">Simulated Load &amp; Heat-Soak Test</h3>
+                  <p data-i18n="step_4_d">
+                    We simulate crank/cam signals, injector loads, and operating temperatures on our ECU rig to guarantee zero intermittent failures.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing / Service Tiers -->
+    <section class="section section-alt" id="pricing">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag" data-i18n="price_tag">TRANSPARENT BENCH RATES</span>
+          <h2 class="section-title" data-i18n="price_title">Clear Service Tiers — Zero Guesswork</h2>
+          <p class="section-desc" data-i18n="price_desc">
+            Diagnostic fee is waived in full when you proceed with the repair. All repairs include our 12-month seal &amp; workmanship warranty.
+          </p>
+        </div>
+
+        <div class="pricing-grid">
+          <div class="price-card">
+            <span class="tier-tag" data-i18n="tier_1_tag">TIER 01</span>
+            <h3 data-i18n="tier_1_name">Bench Diagnostic &amp; Data Backup</h3>
+            <div class="price-amt">
+              <span data-i18n="tier_1_price">Standard Fee</span>
+              <small data-i18n="tier_1_note">(Waived upon repair)</small>
+            </div>
+            <ul class="price-list">
+              <li data-i18n="t1_f1">Full CAN-Bus &amp; power rail bench test</li>
+              <li data-i18n="t1_f2">Thermal &amp; microscopic board inspection</li>
+              <li data-i18n="t1_f3">Complete EEPROM / Flash backup report</li>
+              <li data-i18n="t1_f4">Clear repairability &amp; exact cost quote</li>
+            </ul>
+            <a href="#contact" class="btn btn-outline btn-block" data-i18n="tier_btn">Book Diagnostic</a>
+          </div>
+
+          <div class="price-card featured">
+            <span class="popular-badge" data-i18n="tier_popular">MOST COMMON</span>
+            <span class="tier-tag" data-i18n="tier_2_tag">TIER 02</span>
+            <h3 data-i18n="tier_2_name">Component-Level ECU / TCU Repair</h3>
+            <div class="price-amt">
+              <span data-i18n="tier_2_price">Up to 70% Less</span>
+              <small data-i18n="tier_2_note">than new OEM unit</small>
+            </div>
+            <ul class="price-list">
+              <li data-i18n="t2_f1">Genuine automotive IC / MOSFET replacement</li>
+              <li data-i18n="t2_f2">Ultrasonic cleaning &amp; trace restoration</li>
+              <li data-i18n="t2_f3">Simulated engine load &amp; heat-soak test</li>
+              <li data-i18n="t2_f4">12-Month Lab Warranty certificate</li>
+            </ul>
+            <a href="#contact" class="btn btn-primary btn-block" data-i18n="tier_2_btn">Get Repair Quote</a>
+          </div>
+
+          <div class="price-card">
+            <span class="tier-tag" data-i18n="tier_3_tag">TIER 03</span>
+            <h3 data-i18n="tier_3_name">ECU Programming, Cloning &amp; Coding</h3>
+            <div class="price-amt">
+              <span data-i18n="tier_3_price">Plug &amp; Play</span>
+              <small data-i18n="tier_3_note">software flashing &amp; donor ECUs</small>
+            </div>
+            <ul class="price-list">
+              <li data-i18n="t3_f1">1:1 EEPROM, D-Flash &amp; P-Flash cloning</li>
+              <li data-i18n="t3_f2">ECU / TCU re-flashing &amp; OEM software updates</li>
+              <li data-i18n="t3_f3">VIN, immobilizer &amp; injector coding</li>
+              <li data-i18n="t3_f4">Performance &amp; DPF/EGR programming options</li>
+            </ul>
+            <a href="#contact" class="btn btn-outline btn-block" data-i18n="tier_3_btn">Book Programming</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Case Studies / Reviews -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag" data-i18n="cases_tag">RECENT LAB RECOVERIES</span>
+          <h2 class="section-title" data-i18n="cases_title">Real Faults Solved on Our Bench</h2>
+        </div>
+
+        <div class="cases-grid">
+          <article class="case-card">
+            <div class="case-top">
+              <span class="case-vehicle">Toyota Hilux Revo • 1GD-FTV</span>
+              <span class="case-badge">DENSO ECU</span>
+            </div>
+            <h3 data-i18n="case_1_t">Flood Water Damage &amp; Dead 5V Rail</h3>
+            <p data-i18n="case_1_d">
+              Restored corroded multi-layer PCB traces, replaced blown power management IC, and waterproof-sealed the housing. Saved the owner from a costly full ECU + key set replacement.
+            </p>
+            <div class="case-foot">
+              <span class="mono-val">TURNAROUND: 24H</span>
+              <span class="green-text">VERIFIED ON VEHICLE</span>
+            </div>
+          </article>
+
+          <article class="case-card">
+            <div class="case-top">
+              <span class="case-vehicle">Volkswagen Golf • DQ200 DSG</span>
+              <span class="case-badge">TCU MECHATRONIC</span>
+            </div>
+            <h3 data-i18n="case_2_t">No Gear Selection &amp; U0101 Lost Comm</h3>
+            <p data-i18n="case_2_d">
+              Diagnosed cracked internal aluminum bond wires and voltage regulator fault inside the mechatronic TCU. Repaired and bench-tested all solenoid channels.
+            </p>
+            <div class="case-foot">
+              <span class="mono-val">TURNAROUND: 18H</span>
+              <span class="green-text">12-MO WARRANTY</span>
+            </div>
+          </article>
+
+          <article class="case-card">
+            <div class="case-top">
+              <span class="case-vehicle">Honda Vezel / Fit • I-DCD Hybrid</span>
+              <span class="case-badge">HYBRID &amp; DCT</span>
+            </div>
+            <h3 data-i18n="case_3_t">DCT Actuator Driver &amp; BMS Calibration</h3>
+            <p data-i18n="case_3_d">
+              Replaced burnt actuator phase driver IC and recalibrated clutch &amp; hybrid battery control parameters cleanly without replacing the entire assembly.
+            </p>
+            <div class="case-foot">
+              <span class="mono-val">TURNAROUND: SAME DAY</span>
+              <span class="green-text">ROAD TEST PASSED</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- YouTube Channel & Video Demos -->
+    <section class="section section-alt" id="youtube">
+      <div class="container">
+        <div class="yt-header-row">
+          <div class="section-head yt-head">
+            <span class="section-tag yt-tag" data-i18n="yt_tag">YOUTUBE LAB CHANNEL</span>
+            <h2 class="section-title" data-i18n="yt_title">Watch Our ECU Repairs &amp; Field Scans on YouTube</h2>
+            <p class="section-desc" data-i18n="yt_desc">
+              Step-by-step ECU micro-soldering, programming demos, and Komatsu / CAT / Hino / Deep Sea diagnostic walkthroughs by Dinesh Madushanka.
+            </p>
+          </div>
+          <a
+            href="https://www.youtube.com/@VoltCoreECUMaldives"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-yt btn-lg"
+            id="ytChannelBtn"
+          >
+            <svg viewBox="0 0 24 24" fill="currentColor" class="yt-svg" aria-hidden="true">
+              <path d="M23.5 6.2a3.02 3.02 0 00-2.12-2.14C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.38.56A3.02 3.02 0 00.5 6.2 31.6 31.6 0 000 12a31.6 31.6 0 00.5 5.8 3.02 3.02 0 002.12 2.14c1.88.56 9.38.56 9.38.56s7.5 0 9.38-.56a3.02 3.02 0 002.12-2.14A31.6 31.6 0 0024 12a31.6 31.6 0 00-.5-5.8zM9.6 15.6V8.4L15.8 12l-6.2 3.6z" />
+            </svg>
+            <span data-i18n="yt_btn">Subscribe on YouTube</span>
+          </a>
+        </div>
+
+        <div class="yt-grid">
+          <a
+            href="https://www.youtube.com/@VoltCoreECUMaldives"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="yt-card"
+          >
+            <div class="yt-thumb">
+              <img src="assets/ecu-micro-soldering.jpg" alt="ECU micro-soldering repair demonstration" />
+              <span class="yt-play-circle" aria-hidden="true">▶</span>
+              <span class="yt-duration">BENCH LAB</span>
+            </div>
+            <div class="yt-body">
+              <h3 data-i18n="yt_v1_t">Water-Damaged ECU 5V Rail &amp; IC Micro-Soldering</h3>
+              <p data-i18n="yt_v1_d">Thermal fault tracing, ultrasonic PCB cleaning, and live oscilloscope verification.</p>
+            </div>
+          </a>
+
+          <a
+            href="https://www.youtube.com/@VoltCoreECUMaldives"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="yt-card"
+          >
+            <div class="yt-thumb">
+              <img src="assets/heavy-machinery-scan.jpg" alt="Heavy machinery Komatsu and CAT excavator scanning" />
+              <span class="yt-play-circle" aria-hidden="true">▶</span>
+              <span class="yt-duration">FIELD SCAN</span>
+            </div>
+            <div class="yt-body">
+              <h3 data-i18n="yt_v2_t">Komatsu, Hitachi &amp; Caterpillar Hydraulic ECM Scanning</h3>
+              <p data-i18n="yt_v2_d">Diagnosing J1939 CAN faults, solenoid drivers, and common-rail pressure errors.</p>
+            </div>
+          </a>
+
+          <a
+            href="https://www.youtube.com/@VoltCoreECUMaldives"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="yt-card"
+          >
+            <div class="yt-thumb">
+              <img src="assets/deepsea-truck-diag.jpg" alt="Deep Sea generator and Hino diesel ECM programming" />
+              <span class="yt-play-circle" aria-hidden="true">▶</span>
+              <span class="yt-duration">PROGRAMMING</span>
+            </div>
+            <div class="yt-body">
+              <h3 data-i18n="yt_v3_t">Deep Sea (DSE) Genset &amp; Hino / Volvo ECU Programming</h3>
+              <p data-i18n="yt_v3_d">Generator controller setup, ECM re-flashing, and commercial truck fault recovery.</p>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section section-alt" id="faq">
+      <div class="container faq-container">
+        <div class="section-head">
+          <span class="section-tag" data-i18n="faq_tag">COMMON QUESTIONS</span>
+          <h2 class="section-title" data-i18n="faq_title">Before You Send Your ECU</h2>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item">
+            <button type="button" class="faq-q" aria-expanded="false">
+              <span data-i18n="faq_1_q">Do I need to bring the entire vehicle, or can I courier just the ECU?</span>
+              <span class="faq-plus">+</span>
+            </button>
+            <div class="faq-a">
+              <p data-i18n="faq_1_a">
+                In most cases, you can remove the ECU and courier it directly to our lab. Our bench testing rigs simulate vehicle power, CAN-bus, and sensor signals. For immobilizer pairing or full-car wiring issues, bringing the vehicle (or sending the ECU + key/IMMO box together) is recommended.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-q" aria-expanded="false">
+              <span data-i18n="faq_2_q">Will my car keys and immobilizer still work after repair or cloning?</span>
+              <span class="faq-plus">+</span>
+            </button>
+            <div class="faq-a">
+              <p data-i18n="faq_2_a">
+                Yes. Because we back up and preserve your original EEPROM/Flash security data, your repaired or cloned ECU remains 100% matched to your existing keys and dashboard—just plug it back in and start.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-q" aria-expanded="false">
+              <span data-i18n="faq_3_q">What happens if an ECU is burned beyond repair?</span>
+              <span class="faq-plus">+</span>
+            </button>
+            <div class="faq-a">
+              <p data-i18n="faq_3_a">
+                If the main multi-layer PCB or processor core is physically destroyed, we extract the surviving memory data and clone it onto a healthy used donor ECU so you still avoid expensive brand-new dealership coding.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-q" aria-expanded="false">
+              <span data-i18n="faq_4_q">How do I avoid damaging the repaired ECU again?</span>
+              <span class="faq-plus">+</span>
+            </button>
+            <div class="faq-a">
+              <p data-i18n="faq_4_a">
+                Always inspect external coils, injectors, alternator voltage, and wiring harnesses before reinstalling a repaired ECU. We include a Pinout Check Report telling you exactly which external circuit caused the failure so your mechanic can clear any short first.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact & Booking Form -->
+    <section class="section" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <span class="section-tag" data-i18n="cnt_tag">GET IN TOUCH</span>
+          <h2 class="section-title" data-i18n="cnt_title">Book a Bench Test or Request an Estimate</h2>
+          <p class="section-desc" data-i18n="cnt_desc">
+            Share your vehicle model, ECU part number (if visible on the sticker), and fault codes. Our lead electronics technician will reply with turnaround and pricing.
+          </p>
+
+          <div class="info-cards">
+            <div class="info-row">
+              <span class="info-icon">👨‍🔧</span>
+              <div>
+                <strong data-i18n="cnt_person_t">Lead ECU Specialist &amp; Contact Person</strong>
+                <p>Dinesh Madushanka — Maldives</p>
+              </div>
+            </div>
+            <div class="info-row">
+              <span class="info-icon">📍</span>
+              <div>
+                <strong data-i18n="cnt_loc_t">Service Coverage &amp; Drop-Off</strong>
+                <p data-i18n="cnt_loc_d">Maldives (Nationwide boat/air courier &amp; island ECU drop-off)</p>
+              </div>
+            </div>
+            <div class="info-row">
+              <span class="info-icon">📞</span>
+              <div>
+                <strong data-i18n="cnt_phone_t">Mobile &amp; WhatsApp Bench Desk</strong>
+                <p>
+                  <a href="tel:+9607512539" class="contact-link">+960 751 2539</a>
+                  &nbsp;•&nbsp;
+                  <a
+                    href="https://wa.me/9607512539"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="contact-link cyan-link"
+                  >
+                    WhatsApp Chat
+                  </a>
+                </p>
+              </div>
+            </div>
+            <div class="info-row">
+              <span class="info-icon">✉️</span>
+              <div>
+                <strong data-i18n="cnt_email_t">Direct Lab Email</strong>
+                <p>
+                  <a href="mailto:mthdinesh@gmail.com" class="contact-link cyan-link">mthdinesh@gmail.com</a>
+                </p>
+              </div>
+            </div>
+            <div class="info-row">
+              <span class="info-icon">▶️</span>
+              <div>
+                <strong data-i18n="cnt_yt_t">YouTube Channel</strong>
+                <p>
+                  <a
+                    href="https://www.youtube.com/@VoltCoreECUMaldives"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="contact-link yt-link"
+                  >
+                    @VoltCoreECUMaldives
+                  </a>
+                </p>
+              </div>
+            </div>
+            <div class="info-row">
+              <span class="info-icon">⚡</span>
+              <div>
+                <strong data-i18n="cnt_gar_t">Trade &amp; Garage Partnerships</strong>
+                <p data-i18n="cnt_gar_d">Priority turnaround for partner garages &amp; auto electricians across the Maldives.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <form class="quote-form" id="quoteForm">
+          <div class="form-row-2">
+            <div class="form-group">
+              <label for="ownerName" data-i18n="frm_name">Your Name / Garage</label>
+              <input type="text" id="ownerName" required placeholder="e.g. Ahmed / Island Garage" />
+            </div>
+            <div class="form-group">
+              <label for="ownerPhone" data-i18n="frm_phone">Phone / WhatsApp</label>
+              <input type="tel" id="ownerPhone" required placeholder="+960 751 2539" />
+            </div>
+          </div>
+
+          <div class="form-row-2">
+            <div class="form-group">
+              <label for="vehicleModel" data-i18n="frm_vehicle">Vehicle Make, Model &amp; Year</label>
+              <input type="text" id="vehicleModel" required placeholder="e.g. Toyota Hilux 2018 / BMW F30" />
+            </div>
+            <div class="form-group">
+              <label for="ecuPartNo" data-i18n="frm_ecu">ECU Part No. (Optional)</label>
+              <input type="text" id="ecuPartNo" placeholder="e.g. 89661-0KW10 / 028101..." />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="faultNotes" data-i18n="frm_notes">Fault Codes &amp; Symptoms</label>
+            <textarea
+              id="faultNotes"
+              rows="4"
+              required
+              placeholder="Describe what happened (e.g. P0606 fault, no spark on cylinder 2, water leak, no scanner communication)..."
+            ></textarea>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary btn-lg btn-block" data-i18n="frm_submit">
+              Submit Bench Request
+            </button>
+          </div>
+
+          <div class="form-feedback" id="formFeedback" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <strong>VOLT<span class="accent-text">CORE</span> ECU LAB — MALDIVES</strong>
+        <p data-i18n="foot_tag">Precision Automotive ECU Repair, Programming, Cloning &amp; Bench Testing.</p>
+        <p class="footer-contact-line">
+          Dinesh Madushanka •
+          <a href="tel:+9607512539" class="contact-link">+960 751 2539</a> •
+          <a href="mailto:mthdinesh@gmail.com" class="contact-link cyan-link">mthdinesh@gmail.com</a> •
+          Maldives
+        </p>
+      </div>
+      <div class="footer-links">
+        <a href="#services" data-i18n="nav_services">Services</a>
+        <a href="#machinery" data-i18n="nav_machinery">Machinery</a>
+        <a href="#diagnostics" data-i18n="nav_diagnostics">Fault Checker</a>
+        <a href="#youtube" data-i18n="nav_youtube">YouTube</a>
+        <a href="#contact" data-i18n="nav_cta">Book Bench Test</a>
+      </div>
+      <p class="footer-copy">© <span id="yearNow">2026</span> VoltCore ECU Lab Maldives. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Quick Action -->
+  <a
+    href="https://wa.me/9607512539"
+    target="_blank"
+    rel="noopener noreferrer"
+    class="wa-float"
+    aria-label="Chat on WhatsApp with Dinesh Madushanka"
+  >
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.79 14.07c-.24.68-1.41 1.3-1.95 1.38-.5.07-1.13.1-1.82-.12-.42-.13-.96-.31-1.65-.61-2.91-1.26-4.81-4.2-4.96-4.39-.14-.19-1.18-1.57-1.18-2.99 0-1.42.74-2.12 1.01-2.41.26-.29.58-.36.77-.36.19 0 .39 0 .56.01.18.01.42-.07.66.5.24.58.82 2.01.89 2.16.07.15.12.32.02.51-.1.19-.15.32-.29.49-.15.17-.31.38-.44.51-.15.15-.3.31-.13.6.17.29.76 1.25 1.63 2.02 1.12 1 2.06 1.31 2.35 1.46.29.15.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.39-.24.65-.15.27.1 1.69.8 1.98.94.29.15.48.22.55.34.07.12.07.7-.17 1.38z" />
+    </svg>
+    <span>+960 751 2539</span>
+  </a>
+
+  <script src="app.js"></script>
+</body>
+</html>
